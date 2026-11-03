@@ -20,8 +20,8 @@ dependencies:
   connectivity_plus: ^7.0.0
   shared_models:
     path: ../shared_models
-  cached_query_flutter: ^3.4.0-dev.0
-  cached_storage: ^3.3.0-dev.0
+  cached_query_flutter: ^3.4.0-dev.1
+  cached_storage: ^3.3.0-dev.1
 dev_dependencies:
   flutter_test:
     sdk: flutter
