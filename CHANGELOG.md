@@ -11,6 +11,27 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 Packages with breaking changes:
 
+ - There are no breaking changes in this release.
+
+Packages with other changes:
+
+ - [`cached_query_flutter` - `v4.0.0-dev.1`](#cached_query_flutter---v400-dev1)
+
+---
+
+#### `cached_query_flutter` - `v4.0.0-dev.1`
+
+ - Bump "cached_query_flutter" to `4.0.0-dev.1`.
+
+
+## 2026-11-03
+
+### Changes
+
+---
+
+Packages with breaking changes:
+
  - [`cached_query` - `v4.0.0-dev.0`](#cached_query---v400-dev0)
  - [`cached_query_flutter` - `v3.4.0-dev.1`](#cached_query_flutter---v340-dev1)
  - [`cached_storage` - `v3.3.0-dev.1`](#cached_storage---v330-dev1)

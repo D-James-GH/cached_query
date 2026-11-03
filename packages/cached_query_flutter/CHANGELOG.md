@@ -1,3 +1,7 @@
+## 4.0.0-dev.1
+
+ - Bump "cached_query_flutter" to `4.0.0-dev.1`.
+
 ## 3.4.0-dev.1
 
 > Note: This release has breaking changes.
