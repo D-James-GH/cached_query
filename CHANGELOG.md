@@ -15,6 +15,27 @@ Packages with breaking changes:
 
 Packages with other changes:
 
+ - [`cached_storage` - `v4.0.0-dev.1`](#cached_storage---v400-dev1)
+
+---
+
+#### `cached_storage` - `v4.0.0-dev.1`
+
+ - Bump "cached_storage" to `4.0.0-dev.1`.
+
+
+## 2026-11-03
+
+### Changes
+
+---
+
+Packages with breaking changes:
+
+ - There are no breaking changes in this release.
+
+Packages with other changes:
+
  - [`cached_query_flutter` - `v4.0.0-dev.1`](#cached_query_flutter---v400-dev1)
 
 ---

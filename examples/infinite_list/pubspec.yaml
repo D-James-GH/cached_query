@@ -34,7 +34,7 @@ dependencies:
   flutter:
     sdk: flutter
   cached_query_flutter: ^4.0.0-dev.1
-  cached_storage: ^3.3.0-dev.1
+  cached_storage: ^4.0.0-dev.1
   http: ^1.2.2
   freezed_annotation:
 
